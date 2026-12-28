@@ -19,7 +19,7 @@
 }
 *{box-sizing:border-box;border-radius:0}
 ::selection{background:#3b2d63;color:#efefef}
-html{scroll-behavior:smooth;scrollbar-color:#3a3a3a var(--bg);color-scheme:dark}
+html{scroll-behavior:smooth;scrollbar-color:#3a3a3a var(--bg);color-scheme:dark;background:#111111;color:#efefef}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 body{margin:0;background:var(--bg);color:var(--ink);
   font:300 17px/1.65 var(--font-body);padding:clamp(10px,2.5vw,28px)}
@@ -54,7 +54,8 @@ a:hover{text-decoration-thickness:2px;text-decoration-color:var(--ink)}
 .tree a[aria-current="true"]{color:var(--purple);font-weight:700;
   box-shadow:inset 2px 0 0 var(--purple)}
 .rail-foot{margin-top:auto;font-family:var(--font-mono);font-size:12.5px}
-.pane{background:var(--pane);padding:48px clamp(24px,6vw,72px) 64px}
+.pane,main.pane{background:#161616;color:#efefef;padding:48px clamp(24px,6vw,72px) 64px}
+.pane section,.pane header,.pane footer{background:#161616;color:#efefef}
 .pane>*{max-width:68ch}
 .path{font-family:var(--font-mono);color:var(--purple);font-size:14px;margin:0 0 10px}
 h1{font-family:var(--font-display);font-weight:700;
@@ -75,11 +76,13 @@ footer{margin-top:64px;color:var(--muted);font-size:15px;
 footer a{color:var(--muted)}
 footer a:hover{color:var(--ink)}
 @media (max-width:760px){
+  html,body{background:#111111;color:#efefef;color-scheme:dark}
   body{padding:0}
-  .shell{grid-template-columns:1fr;border:0;min-height:100vh}
-  .rail{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line)}
+  .shell{grid-template-columns:1fr;border:0;min-height:100vh;background:#161616;color:#efefef}
+  .rail{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);background:#161616;color:#efefef}
   .rail-foot{margin-top:0}
   .tree{display:flex;flex-wrap:wrap;gap:6px 14px;padding-left:0}
   .branch{display:none}
-  .pane{padding:36px 22px 56px}
+  .pane,main.pane{padding:36px 22px 56px;background:#161616;color:#efefef}
+  .pane section,.pane header,.pane footer{background:#161616;color:#efefef}
 }
