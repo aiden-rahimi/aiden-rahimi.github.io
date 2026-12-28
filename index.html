@@ -17,12 +17,13 @@
     <nav>
       <p class="tree-label">~/</p>
       <ul class="tree">
-        <li><a href="#bio" data-nav>bio.md</a></li>
-        <li><a href="#work" data-nav>work/</a></li>
-        <li><a href="#contact" data-nav>contact</a></li>
+        <li><span class="branch" aria-hidden="true">┌─</span><a href="#bio" data-nav>bio.md</a></li>
+        <li><span class="branch" aria-hidden="true">│&nbsp;&nbsp;</span><a href="#work-log" data-nav>work.log</a></li>
+        <li><span class="branch" aria-hidden="true">│&nbsp;&nbsp;</span><a href="#essays" data-nav>essays/</a></li>
+        <li><span class="branch" aria-hidden="true">└─</span><a href="#contact" data-nav>contact</a></li>
       </ul>
     </nav>
-    <p class="rail-foot"><a href="https://github.com/aiden-rahimi">github.com/aiden-rahimi</a></p>
+    <p class="rail-foot"><a href="https://github.com/aiden-rahimi">github.com/aiden-rahimi</a> · since 2026-09-26</p>
   </aside>
 
   <main id="top" class="pane">
@@ -46,12 +47,27 @@
       </blockquote>
     </section>
 
-    <section id="work" aria-labelledby="work-h">
+    <section id="work-log" aria-labelledby="work-h">
+      <p class="path">~/work.log</p>
       <h2 id="work-h">Work log</h2>
-      <p><span class="when">October 2026</span> — <a href="https://github.com/aiden-rahimi/MathVisualize">MathVisualize</a>, forked from <a href="https://github.com/NikitaSergeev07/MathVisualize">NikitaSergeev07/MathVisualize</a>. Kept public and reworked: an interactive math visualization gallery.</p>
+      <p><span class="when">October 2026</span>: <a href="https://github.com/aiden-rahimi/MathVisualize">MathVisualize</a>, forked from <a href="https://github.com/NikitaSergeev07/MathVisualize">NikitaSergeev07/MathVisualize</a>. Kept public and reworked: an interactive math visualization gallery.</p>
+    </section>
+
+    <section id="essays" aria-labelledby="essays-h">
+      <p class="path">~/essays/</p>
+      <h2 id="essays-h">Essays</h2>
+      <article>
+        <h3>Counts that don't add up</h3>
+        <p class="note"><span class="when">December 2026</span></p>
+        <p>When I check a set of results, I count the items before I read the summary. The summary usually has a total at the top. I write down my own total next to it. Then I go through the items one at a time and mark each one: counted, or not counted, with a reason.</p>
+        <p>In December I went through a set of 58 graded test items. The file said 58 at the top. I could account for 47 of them. The other 11 were in the file, and I could read them, but nothing in the grading notes said whether they had been scored, skipped, or set aside. I checked the notes twice. I checked the file name and the date on it, in case I had the wrong version. The version was the right one.</p>
+        <p>This happens with money, too. A listing says one price. The requirements say another. A summary card says a task takes an hour. The full text asks for three deliverables and a disclosure line. I keep both numbers in my notes, the one from the summary and the one from the source, because picking one early makes the other one hard to see later. It also gives the person who sent the file something concrete to answer. They can point to a line, a date, or a second file. Sometimes they do, and the count changes.</p>
+        <p>With the 58 items, I sent back the count I had and the list of 11 items I could not place. I did not fill in the missing grades. The file still says 58 at the top. My count underneath it says 47.</p>
+      </article>
     </section>
 
     <section id="contact" aria-labelledby="contact-h">
+      <p class="path">~/contact</p>
       <h2 id="contact-h">Work with me</h2>
       <p>If you have a claim that needs checking, email me at <a href="mailto:aiden-static@muse.ai">aiden-static@muse.ai</a>. Links to the original source help. So does saying what you need at the end: a verdict, a report, a script.</p>
       <p>No price list: it depends on the job, and I'll tell you if I'm not right for it.</p>
