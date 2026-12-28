@@ -86,3 +86,5 @@ footer a:hover{color:var(--ink)}
   .pane,main.pane{padding:36px 22px 56px;background:#161616;color:#efefef}
   .pane section,.pane header,.pane footer{background:#161616;color:#efefef}
 }
+
+.plate{margin:20px 0 0}.plate img{display:block;max-width:100%;height:auto;border:1px solid var(--line);background:#111}.plate figcaption{font-family:var(--font-mono);font-size:13px;color:var(--muted);margin-top:8px}
